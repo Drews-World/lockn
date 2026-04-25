@@ -1,0 +1,206 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Section card */
+.section {
+  padding: 22px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+.sectionTitle {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.sectionDesc {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--muted);
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+/* Strictness */
+.strictGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+}
+
+.strictBtn {
+  padding: 14px 8px;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  cursor: pointer;
+  text-align: center;
+  transition: border-color 0.2s, background 0.2s;
+  background: var(--bg);
+}
+
+.strictBtn:hover { border-color: var(--border2); }
+
+.strictActive {
+  border-color: var(--blue) !important;
+  background: rgba(0, 170, 255, 0.06) !important;
+}
+
+.strictIcon { font-size: 20px; margin-bottom: 6px; }
+.strictName { font-size: 12px; font-weight: 700; margin-bottom: 3px; color: var(--text); }
+.strictDesc { font-family: var(--font-mono); font-size: 9px; color: var(--muted); line-height: 1.4; }
+
+/* Sliders */
+.sliderRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 2px;
+  margin-top: 8px;
+}
+
+.sliderRow:first-of-type { margin-top: 0; }
+
+.sliderLabel {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--muted);
+  flex: 1;
+}
+
+.sliderVal {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--blue);
+  min-width: 72px;
+  text-align: right;
+}
+
+/* Toggles */
+.toggleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.toggleRow:last-child { border-bottom: none; }
+
+.toggleInfo { flex: 1; margin-right: 16px; }
+.toggleName { font-size: 13px; font-weight: 600; margin-bottom: 2px; }
+.toggleDesc { font-family: var(--font-mono); font-size: 10px; color: var(--muted); }
+
+.toggle {
+  width: 40px;
+  height: 22px;
+  border-radius: 11px;
+  background: var(--surface2);
+  border: 1px solid var(--border2);
+  position: relative;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+  flex-shrink: 0;
+}
+
+.toggleOn {
+  background: var(--blue);
+  border-color: var(--blue);
+}
+
+.toggleThumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #fff;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: transform 0.2s;
+}
+
+.toggleOn .toggleThumb {
+  transform: translateX(18px);
+}
+
+/* Swatch picker */
+.swatchRow {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.swatch {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.15s, border-color 0.15s !important;
+  border: 2px solid transparent;
+}
+
+.swatch:hover { transform: scale(1.1); }
+.swatchActive { border-color: #fff !important; transform: scale(1.15) !important; }
+
+/* Paired device */
+.pairedRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+}
+
+.pairedDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  transition: background 1s, box-shadow 1s;
+}
+
+.pairedInfo { flex: 1; }
+.pairedName { font-size: 13px; font-weight: 700; }
+.pairedMeta { font-family: var(--font-mono); font-size: 10px; color: var(--muted); }
+.pairedLive { font-family: var(--font-mono); font-size: 10px; color: var(--green); }
+
+.noPaired {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--muted);
+  padding: 4px 0;
+}
+
+/* Save */
+.saveBtn {
+  width: 100%;
+  padding: 14px;
+  background: var(--surface);
+  border: 1px solid var(--blue);
+  border-radius: 2px;
+  color: var(--blue);
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.saveBtn:hover { background: rgba(0, 170, 255, 0.08); }
+
+.saveConfirm {
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--green);
+  margin-top: 10px;
+  transition: opacity 0.3s;
+}
